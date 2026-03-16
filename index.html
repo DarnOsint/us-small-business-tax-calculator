@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Small Business Tax Calculator 2025 — Self-Employment, LLC, S-Corp &amp; C-Corp</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Free US small business tax calculator 2025. Calculate self-employment tax, LLC vs S-Corp savings, C-Corp double taxation, QBI deduction, quarterly estimated payments, and deductions. Updated with 2025 IRS limits." />
+  <meta name="keywords" content="us small business tax calculator 2025, self employment tax calculator usa, llc vs s corp tax savings calculator, small business quarterly tax calculator, self employed tax estimator 2025, sole proprietor tax calculator, s corp reasonable salary calculator, c corp double taxation calculator, qbi deduction calculator 2025, section 199a deduction calculator, freelancer tax calculator usa, 1099 tax calculator 2025, estimated quarterly tax payments calculator, sep ira contribution calculator, small business deductions calculator" />
+  <meta name="author" content="DarnOsint" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://darnOsint.github.io/us-small-business-tax-calculator/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="US Small Business Tax Calculator 2025 — Free LLC, S-Corp &amp; Self-Employment Tax Tool" />
+  <meta property="og:description" content="Calculate your 2025 self-employment tax, compare LLC vs S-Corp savings, estimate quarterly payments, and track deductions. 100% free, no signup." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://darnOsint.github.io/us-small-business-tax-calculator/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="US Small Business Tax Calculator 2025" />
+  <meta name="twitter:description" content="Free tool: self-employment tax, LLC vs S-Corp savings, C-Corp, QBI deduction, quarterly payments. 2025 IRS rates." />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "US Small Business Tax Calculator 2025",
+    "description": "Free calculator for US small business self-employment tax, LLC vs S-Corp comparison, C-Corp double taxation, QBI deduction, and quarterly estimated tax payments.",
+    "url": "https://darnOsint.github.io/us-small-business-tax-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════════════════════ -->
+<header>
+  <h1>US Small Business <span>Tax Calculator</span> <span class="badge">2025</span></h1>
+  <p class="subtitle">Self-Employment · LLC · S-Corp · C-Corp · QBI Deduction · Quarterly Payments<br>Free, no signup, updated with 2025 IRS rates and limits.</p>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MAIN CONTENT
+════════════════════════════════════════════════════════════ -->
+<main>
+
+  <!-- ── Tabs Navigation ── -->
+  <div class="tabs-wrapper">
+    <nav class="tabs-nav" role="tablist">
+      <button class="tab-btn active" data-tab="tab1" role="tab" aria-selected="true">
+        Self-Employed / LLC
+      </button>
+      <button class="tab-btn" data-tab="tab2" role="tab" aria-selected="false">
+        S-Corp Savings
+      </button>
+      <button class="tab-btn" data-tab="tab3" role="tab" aria-selected="false">
+        C-Corp
+      </button>
+      <button class="tab-btn" data-tab="tab4" role="tab" aria-selected="false">
+        Deductions Tracker
+      </button>
+    </nav>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════
+       TAB 1 — SELF-EMPLOYMENT / LLC TAX
+  ═════════════════════════════════════════════════════════ -->
+  <section class="tab-panel active" id="tab1" role="tabpanel">
+
+    <!-- Inputs -->
+    <div class="card">
+      <div class="card-title"><span class="icon">💼</span> Business &amp; Income Details</div>
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="se_net_profit">
+            Net Business Profit
+            <span class="hint">(after business expenses, before personal deductions)</span>
+          </label>
+          <input type="number" id="se_net_profit" placeholder="e.g. 85000" min="0" step="500" value="85000" />
+        </div>
+
+        <div class="form-group">
+          <label for="se_other_income">Other W-2 / 1099 Income <span class="hint">(spouse, side job, etc.)</span></label>
+          <input type="number" id="se_other_income" placeholder="e.g. 0" min="0" step="500" value="0" />
+        </div>
+
+        <div class="form-group">
+          <label for="se_filing_status">Filing Status</label>
+          <select id="se_filing_status">
+            <option value="single">Single</option>
+            <option value="mfj">Married Filing Jointly</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="se_state">State of Residence</label>
+          <select id="se_state">
+            <option value="AL">Alabama (5.0%)</option>
+            <option value="AK">Alaska (0% — no income tax)</option>
+            <option value="AZ">Arizona (2.5%)</option>
+            <option value="AR">Arkansas (4.7%)</option>
+            <option value="CA">California (9.3%)</option>
+            <option value="CO">Colorado (4.4%)</option>
+            <option value="CT">Connecticut (6.99%)</option>
+            <option value="DE">Delaware (6.6%)</option>
+            <option value="FL">Florida (0% — no income tax)</option>
+            <option value="GA">Georgia (5.5%)</option>
+            <option value="HI">Hawaii (11.0%)</option>
+            <option value="ID">Idaho (5.8%)</option>
+            <option value="IL">Illinois (4.95%)</option>
+            <option value="IN">Indiana (3.05%)</option>
+            <option value="IA">Iowa (5.7%)</option>
+            <option value="KS">Kansas (5.7%)</option>
+            <option value="KY">Kentucky (4.5%)</option>
+            <option value="LA">Louisiana (6.0%)</option>
+            <option value="ME">Maine (7.15%)</option>
+            <option value="MD">Maryland (5.75%)</option>
+            <option value="MA">Massachusetts (5.0%)</option>
+            <option value="MI">Michigan (4.25%)</option>
+            <option value="MN">Minnesota (9.85%)</option>
+            <option value="MS">Mississippi (5.0%)</option>
+            <option value="MO">Missouri (4.8%)</option>
+            <option value="MT">Montana (6.9%)</option>
+            <option value="NE">Nebraska (6.64%)</option>
+            <option value="NV">Nevada (0% — no income tax)</option>
+            <option value="NH">New Hampshire (0%)</option>
+            <option value="NJ">New Jersey (10.75%)</option>
+            <option value="NM">New Mexico (5.9%)</option>
+            <option value="NY">New York (10.9%)</option>
+            <option value="NC">North Carolina (4.75%)</option>
+            <option value="ND">North Dakota (2.5%)</option>
+            <option value="OH">Ohio (3.5%)</option>
+            <option value="OK">Oklahoma (4.75%)</option>
+            <option value="OR">Oregon (9.9%)</option>
+            <option value="PA">Pennsylvania (3.07%)</option>
+            <option value="RI">Rhode Island (5.99%)</option>
+            <option value="SC">South Carolina (6.4%)</option>
+            <option value="SD">South Dakota (0% — no income tax)</option>
+            <option value="TN">Tennessee (0% — no income tax)</option>
+            <option value="TX" selected>Texas (0% — no income tax)</option>
+            <option value="UT">Utah (4.65%)</option>
+            <option value="VT">Vermont (8.75%)</option>
+            <option value="VA">Virginia (5.75%)</option>
+            <option value="WA">Washington (0% — no income tax)</option>
+            <option value="WV">West Virginia (6.5%)</option>
+            <option value="WI">Wisconsin (7.65%)</option>
+            <option value="WY">Wyoming (0% — no income tax)</option>
+            <option value="DC">Washington DC (10.75%)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="se_sstb" style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+            <input type="checkbox" id="se_sstb" style="width:auto;accent-color:#3b82f6;" />
+            Specified Service Trade/Business (SSTB)?
+          </label>
+          <span class="text-sm text-muted" style="margin-top:2px;">
+            SSTBs: law, health, consulting, finance, athletics, performing arts, etc.
+            QBI deduction phases out at higher incomes for SSTBs.
+          </span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div id="se_results">
+
+      <div class="card">
+        <div class="card-title"><span class="icon">📊</span> Tax Summary</div>
+        <div class="results-grid">
+          <div class="result-box danger">
+            <div class="result-label">SE Tax (15.3% / 2.9%)</div>
+            <div class="result-value" id="r_se_tax">$0</div>
+            <div class="result-sub">Social Security + Medicare</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">SE Tax Deduction (50%)</div>
+            <div class="result-value" id="r_se_deduction">$0</div>
+            <div class="result-sub">Reduces adjusted gross income</div>
+          </div>
+          <div class="result-box success">
+            <div class="result-label">QBI Deduction (Sec. 199A)</div>
+            <div class="result-value" id="r_qbi_deduction">$0</div>
+            <div class="result-sub" id="qbi_note">20% of qualified business income</div>
+          </div>
+          <div class="result-box warning">
+            <div class="result-label">Federal Income Tax</div>
+            <div class="result-value" id="r_fed_income_tax">$0</div>
+            <div class="result-sub">After all deductions</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">State Income Tax</div>
+            <div class="result-value" id="r_state_tax">$0</div>
+            <div class="result-sub">Estimated — varies by state</div>
+          </div>
+          <div class="result-box highlight">
+            <div class="result-label">Total Federal Tax Bill</div>
+            <div class="result-value" id="r_total_federal">$0</div>
+            <div class="result-sub">SE tax + federal income tax</div>
+          </div>
+          <div class="result-box danger">
+            <div class="result-label">Total Tax (Fed + State)</div>
+            <div class="result-value" id="r_total_tax">$0</div>
+            <div class="result-sub">Combined estimated burden</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">Effective Tax Rate</div>
+            <div class="result-value" id="r_effective_rate">0%</div>
+            <div class="result-sub">Total tax / gross profit</div>
+          </div>
+          <div class="result-box success">
+            <div class="result-label">Estimated Take-Home</div>
+            <div class="result-value" id="r_take_home">$0</div>
+            <div class="result-sub">After all taxes</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tax Breakdown Bars -->
+      <div class="card">
+        <div class="card-title"><span class="icon">📉</span> Tax Breakdown</div>
+        <div class="comparison-bar">
+          <div class="bar-label">SE Tax</div>
+          <div class="bar-track"><div class="bar-fill red" id="bar_se" style="width:0%"></div></div>
+          <div class="bar-amount" id="r_bar_se_tax"></div>
+        </div>
+        <div class="comparison-bar">
+          <div class="bar-label">Federal Income</div>
+          <div class="bar-track"><div class="bar-fill blue" id="bar_fed" style="width:0%"></div></div>
+          <div class="bar-amount" id="r_bar_fed_tax"></div>
+        </div>
+        <div class="comparison-bar">
+          <div class="bar-label">State Tax</div>
+          <div class="bar-track"><div class="bar-fill purple" id="bar_state" style="width:0%"></div></div>
+          <div class="bar-amount" id="r_bar_state_tax"></div>
+        </div>
+        <div class="info-box" style="margin-top:14px;">
+          <strong>2025 SE Tax Details:</strong> SE tax applies to 92.35% of net profit.
+          The first $176,100 of net SE income is taxed at 15.3% (12.4% Social Security + 2.9% Medicare).
+          Income above $176,100 is taxed at 2.9% (Medicare only).
+          You deduct 50% of SE tax from gross income before calculating income tax.
+        </div>
+      </div>
+
+      <!-- Quarterly Estimated Payments -->
+      <div class="card">
+        <div class="card-title"><span class="icon">🗓</span> 2025 Quarterly Estimated Tax Payments</div>
+        <p class="text-sm text-muted" style="margin-bottom:12px;">
+          If you expect to owe $1,000+ in federal taxes, the IRS requires quarterly estimated payments.
+          Missing payments results in underpayment penalties. Pay via IRS Direct Pay or EFTPS.
+        </p>
+        <table class="quarterly-table">
+          <thead>
+            <tr>
+              <th>Quarter</th>
+              <th>Income Period</th>
+              <th>Due Date</th>
+              <th>Amount Due</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Q1 2025</td>
+              <td>Jan 1 – Mar 31</td>
+              <td id="q1_date">Apr 15, 2025</td>
+              <td id="q1_amount">$0</td>
+            </tr>
+            <tr>
+              <td>Q2 2025</td>
+              <td>Apr 1 – May 31</td>
+              <td id="q2_date">Jun 16, 2025</td>
+              <td id="q2_amount">$0</td>
+            </tr>
+            <tr>
+              <td>Q3 2025</td>
+              <td>Jun 1 – Aug 31</td>
+              <td id="q3_date">Sep 15, 2025</td>
+              <td id="q3_amount">$0</td>
+            </tr>
+            <tr>
+              <td>Q4 2025</td>
+              <td>Sep 1 – Dec 31</td>
+              <td id="q4_date">Jan 15, 2026</td>
+              <td id="q4_amount">$0</td>
+            </tr>
+            <tr style="border-top:2px solid var(--border);">
+              <td colspan="3" class="fw-bold">Annual Total</td>
+              <td class="fw-bold" id="r_total_federal_q">$0</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="info-box" style="margin-top:12px;">
+          <strong>Safe Harbor:</strong> To avoid underpayment penalties, pay the lesser of
+          (1) 100% of prior year's tax liability (110% if prior year AGI &gt; $150,000), or
+          (2) 90% of current year's expected tax. Quarterly amounts shown are 25% of your estimated annual federal tax.
+          Pay at <a href="https://www.irs.gov/payments/direct-pay" target="_blank" rel="noopener">IRS Direct Pay</a>.
+        </div>
+      </div>
+
+    </div><!-- /se_results -->
+
+  </section><!-- /tab1 -->
+
+  <!-- ════════════════════════════════════════════════════════
+       TAB 2 — S-CORP TAX SAVINGS
+  ═════════════════════════════════════════════════════════ -->
+  <section class="tab-panel" id="tab2" role="tabpanel">
+
+    <div class="card">
+      <div class="card-title"><span class="icon">🏢</span> LLC vs S-Corp Comparison</div>
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="sc_net_profit">Net Business Profit</label>
+          <input type="number" id="sc_net_profit" placeholder="e.g. 150000" min="0" step="500" value="150000" />
+        </div>
+
+        <div class="form-group">
+          <label for="sc_salary">
+            Reasonable S-Corp Salary
+            <span class="hint">(must be reasonable for your role — IRS audits low salaries)</span>
+          </label>
+          <input type="number" id="sc_salary" placeholder="e.g. 70000" min="0" step="1000" value="70000" />
+        </div>
+
+        <div class="form-group">
+          <label for="sc_filing_status">Filing Status</label>
+          <select id="sc_filing_status">
+            <option value="single">Single</option>
+            <option value="mfj">Married Filing Jointly</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="sc_state">State</label>
+          <select id="sc_state">
+            <option value="AL">Alabama (5.0%)</option>
+            <option value="AK">Alaska (0%)</option>
+            <option value="AZ">Arizona (2.5%)</option>
+            <option value="AR">Arkansas (4.7%)</option>
+            <option value="CA">California (9.3%)</option>
+            <option value="CO">Colorado (4.4%)</option>
+            <option value="CT">Connecticut (6.99%)</option>
+            <option value="DE">Delaware (6.6%)</option>
+            <option value="FL">Florida (0%)</option>
+            <option value="GA">Georgia (5.5%)</option>
+            <option value="HI">Hawaii (11.0%)</option>
+            <option value="ID">Idaho (5.8%)</option>
+            <option value="IL">Illinois (4.95%)</option>
+            <option value="IN">Indiana (3.05%)</option>
+            <option value="IA">Iowa (5.7%)</option>
+            <option value="KS">Kansas (5.7%)</option>
+            <option value="KY">Kentucky (4.5%)</option>
+            <option value="LA">Louisiana (6.0%)</option>
+            <option value="ME">Maine (7.15%)</option>
+            <option value="MD">Maryland (5.75%)</option>
+            <option value="MA">Massachusetts (5.0%)</option>
+            <option value="MI">Michigan (4.25%)</option>
+            <option value="MN">Minnesota (9.85%)</option>
+            <option value="MS">Mississippi (5.0%)</option>
+            <option value="MO">Missouri (4.8%)</option>
+            <option value="MT">Montana (6.9%)</option>
+            <option value="NE">Nebraska (6.64%)</option>
+            <option value="NV">Nevada (0%)</option>
+            <option value="NH">New Hampshire (0%)</option>
+            <option value="NJ">New Jersey (10.75%)</option>
+            <option value="NM">New Mexico (5.9%)</option>
+            <option value="NY">New York (10.9%)</option>
+            <option value="NC">North Carolina (4.75%)</option>
+            <option value="ND">North Dakota (2.5%)</option>
+            <option value="OH">Ohio (3.5%)</option>
+            <option value="OK">Oklahoma (4.75%)</option>
+            <option value="OR">Oregon (9.9%)</option>
+            <option value="PA">Pennsylvania (3.07%)</option>
+            <option value="RI">Rhode Island (5.99%)</option>
+            <option value="SC">South Carolina (6.4%)</option>
+            <option value="SD">South Dakota (0%)</option>
+            <option value="TN">Tennessee (0%)</option>
+            <option value="TX" selected>Texas (0%)</option>
+            <option value="UT">Utah (4.65%)</option>
+            <option value="VT">Vermont (8.75%)</option>
+            <option value="VA">Virginia (5.75%)</option>
+            <option value="WA">Washington (0%)</option>
+            <option value="WV">West Virginia (6.5%)</option>
+            <option value="WI">Wisconsin (7.65%)</option>
+            <option value="WY">Wyoming (0%)</option>
+            <option value="DC">Washington DC (10.75%)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="sc_overhead">
+            S-Corp Annual Overhead Cost
+            <span class="hint">(accounting, payroll, state fees — typical $800–$2,500/yr)</span>
+          </label>
+          <input type="number" id="sc_overhead" placeholder="e.g. 1500" min="0" step="100" value="1500" />
+        </div>
+
+      </div>
+    </div>
+
+    <!-- S-Corp Results -->
+    <div id="sc_results">
+
+      <div class="card">
+        <div class="card-title"><span class="icon">⚖️</span> LLC vs S-Corp Tax Comparison</div>
+
+        <!-- Comparison Bars -->
+        <div style="margin-bottom:20px;">
+          <div class="comparison-bar">
+            <div class="bar-label" style="font-weight:700;">LLC/Sole Prop</div>
+            <div class="bar-track"><div class="bar-fill red" id="sc_bar_llc" style="width:0%"></div></div>
+            <div class="bar-amount text-danger fw-bold" id="r_sc_llc_total">$0</div>
+          </div>
+          <div class="comparison-bar">
+            <div class="bar-label" style="font-weight:700;">S-Corp</div>
+            <div class="bar-track"><div class="bar-fill green" id="sc_bar_scorp" style="width:0%"></div></div>
+            <div class="bar-amount text-success fw-bold" id="r_sc_corp_total">$0</div>
+          </div>
+        </div>
+
+        <div class="results-grid">
+          <div class="result-box danger">
+            <div class="result-label">LLC Total Tax</div>
+            <div class="result-value" id="r_sc_llc_total2">—</div>
+            <div class="result-sub">SE tax + income tax + state</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">LLC SE Tax</div>
+            <div class="result-value" id="r_sc_llc_se_tax">$0</div>
+            <div class="result-sub">15.3% / 2.9% on all profit</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">LLC Income + State Tax</div>
+            <div class="result-value" id="r_sc_llc_income">$0</div>
+            <div class="result-sub">Federal + state income tax</div>
+          </div>
+        </div>
+
+        <hr class="section-divider" />
+
+        <div class="results-grid">
+          <div class="result-box success">
+            <div class="result-label">S-Corp Total Tax</div>
+            <div class="result-value" id="r_sc_corp_total2">—</div>
+            <div class="result-sub">Payroll + income + overhead</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">Payroll Taxes (FICA)</div>
+            <div class="result-value" id="r_sc_payroll">$0</div>
+            <div class="result-sub">Both employer + employee portions</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">Income + State Tax</div>
+            <div class="result-value" id="r_sc_corp_income">$0</div>
+            <div class="result-sub">On salary + distribution</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">Accounting Overhead</div>
+            <div class="result-value" id="r_sc_overhead">$0</div>
+            <div class="result-sub">Payroll services, CPA, state fees</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">Distribution (No SE Tax)</div>
+            <div class="result-value" id="r_sc_distribution">$0</div>
+            <div class="result-sub">Profit passed through, FICA-free</div>
+          </div>
+        </div>
+
+        <hr class="section-divider" />
+
+        <div class="results-grid">
+          <div class="result-box success">
+            <div class="result-label">Net Annual Savings</div>
+            <div class="result-value" id="r_sc_savings">$0</div>
+            <div class="result-sub">After accounting overhead</div>
+          </div>
+          <div class="result-box highlight">
+            <div class="result-label">Gross Tax Savings</div>
+            <div class="result-value" id="r_sc_savings_raw">$0</div>
+            <div class="result-sub">Before overhead costs</div>
+          </div>
+        </div>
+
+        <!-- Break-even indicator -->
+        <div class="breakeven-indicator" style="margin-top:16px;">
+          <div class="breakeven-dot good" id="sc_breakeven_dot"></div>
+          <div class="breakeven-text" id="sc_breakeven_text">Calculating...</div>
+        </div>
+
+        <div class="warning-box">
+          <strong>IRS "Reasonable Salary" Requirement:</strong> The IRS requires S-Corp
+          owner-employees to pay themselves a reasonable salary comparable to what
+          you'd pay someone else to do the same work. Setting salary artificially low
+          triggers IRS audits. A good rule of thumb: salary = 40–60% of total compensation
+          for most service businesses.
+        </div>
+      </div>
+
+      <div class="info-box">
+        <strong>When does S-Corp make sense?</strong> Generally, S-Corp election becomes
+        advantageous when your net profit is consistently above $50,000–$80,000/year after
+        expenses. Below that, accounting overhead often exceeds the FICA savings.
+        S-Corp also involves additional state filings, payroll processing, and annual
+        corporate minutes. Consult a CPA before electing S-Corp status.
+      </div>
+
+    </div><!-- /sc_results -->
+
+  </section><!-- /tab2 -->
+
+  <!-- ════════════════════════════════════════════════════════
+       TAB 3 — C-CORP
+  ═════════════════════════════════════════════════════════ -->
+  <section class="tab-panel" id="tab3" role="tabpanel">
+
+    <div class="card">
+      <div class="card-title"><span class="icon">🏦</span> C-Corporation Tax Calculator</div>
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="cc_profit">Corporate Net Income (Pre-Tax Profit)</label>
+          <input type="number" id="cc_profit" placeholder="e.g. 200000" min="0" step="1000" value="200000" />
+        </div>
+
+        <div class="form-group">
+          <label for="cc_state">State of Incorporation / Operations</label>
+          <select id="cc_state">
+            <option value="AL">Alabama (6.5%)</option>
+            <option value="AK">Alaska (9.0%)</option>
+            <option value="AZ">Arizona (4.8%)</option>
+            <option value="AR">Arkansas (6.4%)</option>
+            <option value="CA">California (8.84%)</option>
+            <option value="CO">Colorado (4.4%)</option>
+            <option value="CT">Connecticut (7.5%)</option>
+            <option value="DE">Delaware (8.5%)</option>
+            <option value="FL">Florida (5.5%)</option>
+            <option value="GA">Georgia (5.5%)</option>
+            <option value="HI">Hawaii (6.4%)</option>
+            <option value="ID">Idaho (5.8%)</option>
+            <option value="IL">Illinois (9.5%)</option>
+            <option value="IN">Indiana (4.2%)</option>
+            <option value="IA">Iowa (8.5%)</option>
+            <option value="KS">Kansas (7.0%)</option>
+            <option value="KY">Kentucky (5.0%)</option>
+            <option value="LA">Louisiana (7.5%)</option>
+            <option value="ME">Maine (8.4%)</option>
+            <option value="MD">Maryland (8.5%)</option>
+            <option value="MA">Massachusetts (8.0%)</option>
+            <option value="MI">Michigan (6.0%)</option>
+            <option value="MN">Minnesota (9.8%)</option>
+            <option value="MS">Mississippi (5.0%)</option>
+            <option value="MO">Missouri (4.0%)</option>
+            <option value="MT">Montana (6.8%)</option>
+            <option value="NE">Nebraska (7.5%)</option>
+            <option value="NV">Nevada (0% — no corp tax)</option>
+            <option value="NH">New Hampshire (7.7%)</option>
+            <option value="NJ">New Jersey (9.0%)</option>
+            <option value="NM">New Mexico (5.8%)</option>
+            <option value="NY">New York (6.5%)</option>
+            <option value="NC">North Carolina (2.5%)</option>
+            <option value="ND">North Dakota (4.2%)</option>
+            <option value="OH">Ohio (0% — Commercial Activity Tax)</option>
+            <option value="OK">Oklahoma (4.0%)</option>
+            <option value="OR">Oregon (7.6%)</option>
+            <option value="PA">Pennsylvania (9.99%)</option>
+            <option value="RI">Rhode Island (7.0%)</option>
+            <option value="SC">South Carolina (5.0%)</option>
+            <option value="SD">South Dakota (0% — no corp tax)</option>
+            <option value="TN">Tennessee (6.5%)</option>
+            <option value="TX" selected>Texas (0% — no corp income tax)</option>
+            <option value="UT">Utah (4.8%)</option>
+            <option value="VT">Vermont (8.5%)</option>
+            <option value="VA">Virginia (6.0%)</option>
+            <option value="WA">Washington (0%)</option>
+            <option value="WV">West Virginia (6.5%)</option>
+            <option value="WI">Wisconsin (7.9%)</option>
+            <option value="WY">Wyoming (0% — no corp tax)</option>
+            <option value="DC">Washington DC (8.5%)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="cc_div_pct">
+            % of After-Tax Profit Distributed as Dividends
+            <span class="hint">(0% = retained in corp, 100% = all distributed)</span>
+          </label>
+          <input type="number" id="cc_div_pct" placeholder="e.g. 80" min="0" max="100" step="5" value="80" />
+        </div>
+
+        <div class="form-group">
+          <label for="cc_filing_status">Owner's Personal Filing Status</label>
+          <select id="cc_filing_status">
+            <option value="single">Single</option>
+            <option value="mfj">Married Filing Jointly</option>
+          </select>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- C-Corp Results -->
+    <div id="cc_results">
+
+      <div class="card">
+        <div class="card-title"><span class="icon">💰</span> C-Corp Tax Results</div>
+
+        <!-- Layer 1: Corporate Tax -->
+        <p class="text-sm text-muted fw-bold" style="margin-bottom:10px;">LAYER 1 — Corporate Level Tax</p>
+        <div class="results-grid">
+          <div class="result-box danger">
+            <div class="result-label">Federal Corporate Tax (21%)</div>
+            <div class="result-value" id="r_cc_fed_corp">$0</div>
+            <div class="result-sub">Flat 21% federal rate</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">State Corporate Tax</div>
+            <div class="result-value" id="r_cc_state_corp">$0</div>
+            <div class="result-sub" id="r_cc_state_rate">0%</div>
+          </div>
+          <div class="result-box success">
+            <div class="result-label">After-Tax Corporate Income</div>
+            <div class="result-value" id="r_cc_after_corp">$0</div>
+            <div class="result-sub">Available for distribution or retention</div>
+          </div>
+        </div>
+
+        <hr class="section-divider" />
+
+        <!-- Layer 2: Personal Dividend Tax -->
+        <p class="text-sm text-muted fw-bold" style="margin-bottom:10px;">LAYER 2 — Personal Dividend Tax (Double Taxation)</p>
+        <div class="results-grid">
+          <div class="result-box">
+            <div class="result-label">Dividends Distributed</div>
+            <div class="result-value" id="r_cc_dividends">$0</div>
+            <div class="result-sub">Based on % selected above</div>
+          </div>
+          <div class="result-box">
+            <div class="result-label">Qualified Dividend Rate</div>
+            <div class="result-value" id="r_cc_qdrate">0%</div>
+            <div class="result-sub">0% / 15% / 20% (2025)</div>
+          </div>
+          <div class="result-box warning">
+            <div class="result-label">Personal Dividend Tax</div>
+            <div class="result-value" id="r_cc_div_tax">$0</div>
+            <div class="result-sub">Qualified dividend rate</div>
+          </div>
+        </div>
+
+        <hr class="section-divider" />
+
+        <!-- Combined -->
+        <div class="results-grid">
+          <div class="result-box danger">
+            <div class="result-label">Total Combined Tax Burden</div>
+            <div class="result-value" id="r_cc_total_burden">$0</div>
+            <div class="result-sub">Corporate + dividend tax</div>
+          </div>
+          <div class="result-box warning">
+            <div class="result-label">Effective Combined Rate</div>
+            <div class="result-value" id="r_cc_effective">0%</div>
+            <div class="result-sub">Total tax / pre-tax profit</div>
+          </div>
+          <div class="result-box success">
+            <div class="result-label">Owner Take-Home</div>
+            <div class="result-value" id="r_cc_takehome">$0</div>
+            <div class="result-sub">After all corporate + personal tax</div>
+          </div>
+        </div>
+
+        <div class="warning-box" style="margin-top:16px;">
+          <strong>C-Corp Double Taxation:</strong> C-Corps pay corporate income tax at 21%
+          federally. When profits are distributed to shareholders as dividends, shareholders
+          pay personal income tax again on those dividends — this is "double taxation."
+          Qualified dividends are taxed at 0%, 15%, or 20% depending on personal income level.
+          Retained earnings avoid the second layer of tax until distributed.
+        </div>
+
+        <div class="info-box" style="margin-top:12px;">
+          <strong>When does C-Corp make sense?</strong> C-Corps are typically advantageous when:
+          (1) you plan to raise VC/institutional funding (investors prefer C-Corp structure);
+          (2) you intend to retain most profits in the company for reinvestment (avoids double
+          tax until distribution); (3) you qualify for QSBS (Qualified Small Business Stock)
+          exclusion under IRC §1202, which can exclude up to $10M in capital gains on exit;
+          (4) you want to offer ISO stock options to employees.
+        </div>
+      </div>
+
+    </div><!-- /cc_results -->
+
+  </section><!-- /tab3 -->
+
+  <!-- ════════════════════════════════════════════════════════
+       TAB 4 — DEDUCTIONS TRACKER
+  ═════════════════════════════════════════════════════════ -->
+  <section class="tab-panel" id="tab4" role="tabpanel">
+
+    <div class="card">
+      <div class="card-title"><span class="icon">🧾</span> Business Deductions Tracker</div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="ded_net_profit">Net Business Profit (Before Deductions)</label>
+          <input type="number" id="ded_net_profit" placeholder="e.g. 100000" min="0" step="500" value="100000" />
+        </div>
+        <div class="form-group">
+          <label for="ded_filing_status">Filing Status</label>
+          <select id="ded_filing_status">
+            <option value="single">Single</option>
+            <option value="mfj">Married Filing Jointly</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Home Office -->
+    <div class="card">
+      <div class="card-title"><span class="icon">🏠</span> Home Office Deduction</div>
+      <p class="text-sm text-muted" style="margin-bottom:14px;">
+        IRS requires exclusive and regular use for business. Calculator uses the higher of the
+        actual expense method (proportional home costs) vs. simplified method ($5/sq ft, up to 300 sq ft).
+      </p>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="ded_home_sqft">Office Square Footage</label>
+          <input type="number" id="ded_home_sqft" placeholder="e.g. 200" min="0" step="10" value="200" />
+        </div>
+        <div class="form-group">
+          <label for="ded_home_total_sqft">Total Home Square Footage</label>
+          <input type="number" id="ded_home_total_sqft" placeholder="e.g. 1800" min="1" step="50" value="1800" />
+        </div>
+        <div class="form-group">
+          <label for="ded_home_monthly">Monthly Home Costs <span class="hint">(rent/mortgage + utilities)</span></label>
+          <input type="number" id="ded_home_monthly" placeholder="e.g. 2500" min="0" step="100" value="2500" />
+        </div>
+      </div>
+      <div class="mt-16">
+        <span class="text-sm text-muted">Estimated Deduction: </span>
+        <span class="fw-bold text-success" id="r_ded_home">$0</span>
+        <span class="text-sm text-muted"> (higher of actual vs. simplified method)</span>
+      </div>
+    </div>
+
+    <!-- Vehicle -->
+    <div class="card">
+      <div class="card-title"><span class="icon">🚗</span> Vehicle — Standard Mileage Rate</div>
+      <p class="text-sm text-muted" style="margin-bottom:14px;">
+        2024 IRS standard mileage rate: <strong class="text-accent">$0.67 per mile</strong>.
+        Keep a mileage log. You can use either standard mileage or actual expenses (not both for the same vehicle).
+      </p>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="ded_miles">Business Miles Driven (Annual)</label>
+          <input type="number" id="ded_miles" placeholder="e.g. 10000" min="0" step="100" value="10000" />
+        </div>
+      </div>
+      <div class="mt-16">
+        <span class="text-sm text-muted">Vehicle Deduction: </span>
+        <span class="fw-bold text-success" id="r_ded_vehicle">$0</span>
+        <span class="text-sm text-muted"> (miles × $0.67)</span>
+      </div>
+    </div>
+
+    <!-- Health Insurance -->
+    <div class="card">
+      <div class="card-title"><span class="icon">❤️</span> Self-Employed Health Insurance Deduction</div>
+      <p class="text-sm text-muted" style="margin-bottom:14px;">
+        100% deductible from gross income (not subject to SE tax savings). Includes medical, dental,
+        vision premiums for yourself, spouse, and dependents. Cannot exceed net self-employment income.
+      </p>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="ded_health_insurance">Annual Health Insurance Premiums</label>
+          <input type="number" id="ded_health_insurance" placeholder="e.g. 7200" min="0" step="100" value="7200" />
+        </div>
+      </div>
+      <div class="mt-16">
+        <span class="text-sm text-muted">Deduction: </span>
+        <span class="fw-bold text-success" id="r_ded_health">$0</span>
+      </div>
+    </div>
+
+    <!-- Retirement -->
+    <div class="card">
+      <div class="card-title"><span class="icon">🏦</span> Retirement Contributions</div>
+      <div class="deductions-list">
+
+        <!-- SEP-IRA -->
+        <div class="deduction-item">
+          <div class="deduction-item-header">
+            <div>
+              <div class="deduction-item-title">SEP-IRA</div>
+              <div class="deduction-item-desc">
+                Up to <strong>25% of net SE income</strong> (after SE deduction), max <strong>$69,000</strong> for 2025.
+                Easiest retirement plan for sole proprietors — open until tax deadline including extensions.
+              </div>
+            </div>
+            <div class="deduction-savings" id="r_ded_sep">$0</div>
+          </div>
+          <div class="deduction-item-input" style="margin-top:10px;">
+            <input type="number" id="ded_sep_ira" placeholder="e.g. 15000" min="0" step="500" value="15000" />
+            <span class="unit">Max allowed: <strong id="r_ded_sep_max">calculating...</strong></span>
+          </div>
+          <div id="sep_warning" class="text-sm text-danger mt-8 hidden"></div>
+        </div>
+
+        <!-- SIMPLE IRA -->
+        <div class="deduction-item">
+          <div class="deduction-item-header">
+            <div>
+              <div class="deduction-item-title">SIMPLE IRA — Employee Elective Deferral</div>
+              <div class="deduction-item-desc">
+                Max <strong>$16,000</strong> elective deferral for 2025.
+                Plus <strong>$3,500</strong> catch-up if age 50+.
+                Requires employer matching (2% or 3%). Best for businesses with employees.
+              </div>
+            </div>
+            <div class="deduction-savings" id="r_ded_simple">$0</div>
+          </div>
+          <div class="deduction-item-input">
+            <input type="number" id="ded_simple_ira" placeholder="Elective deferral" min="0" max="16000" step="500" value="0" />
+            <span class="unit">Elective (max $16,000)</span>
+          </div>
+          <div class="deduction-item-input" style="margin-top:6px;">
+            <input type="number" id="ded_simple_catchup" placeholder="Catch-up (50+)" min="0" max="3500" step="500" value="0" />
+            <span class="unit">Catch-up age 50+ (max $3,500)</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Other Deductions -->
+    <div class="card">
+      <div class="card-title"><span class="icon">📋</span> Other Common Business Deductions</div>
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="ded_software">Software &amp; Subscriptions <span class="hint">(100% deductible)</span></label>
+          <input type="number" id="ded_software" placeholder="e.g. 2400" min="0" step="100" value="0" />
+        </div>
+
+        <div class="form-group">
+          <label for="ded_travel">Business Travel <span class="hint">(flights, hotels, 100% deductible)</span></label>
+          <input type="number" id="ded_travel" placeholder="e.g. 3000" min="0" step="100" value="0" />
+        </div>
+
+        <div class="form-group">
+          <label for="ded_meals">Meals &amp; Entertainment <span class="hint">(enter full amount — 50% deductible)</span></label>
+          <input type="number" id="ded_meals" placeholder="e.g. 2000" min="0" step="100" value="0" />
+        </div>
+
+        <div class="form-group">
+          <label for="ded_phone">Phone &amp; Internet <span class="hint">(business-use portion)</span></label>
+          <input type="number" id="ded_phone" placeholder="e.g. 1800" min="0" step="100" value="0" />
+        </div>
+
+        <div class="form-group">
+          <label for="ded_marketing">Advertising &amp; Marketing <span class="hint">(100% deductible)</span></label>
+          <input type="number" id="ded_marketing" placeholder="e.g. 5000" min="0" step="100" value="0" />
+        </div>
+
+        <div class="form-group">
+          <label for="ded_other">Other Business Expenses <span class="hint">(office supplies, education, tools, etc.)</span></label>
+          <input type="number" id="ded_other" placeholder="e.g. 1000" min="0" step="100" value="0" />
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Deductions Summary -->
+    <div id="ded_results">
+      <div class="card">
+        <div class="card-title"><span class="icon">✅</span> Deductions Summary</div>
+        <table class="breakdown-table">
+          <thead>
+            <tr>
+              <th>Deduction Category</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="deduct-row"><td>Home Office</td><td id="r_ded_home2">$0</td></tr>
+            <tr class="deduct-row"><td>Vehicle Mileage ($0.67/mile)</td><td id="r_ded_vehicle2">$0</td></tr>
+            <tr class="deduct-row"><td>Self-Employed Health Insurance</td><td id="r_ded_health2">$0</td></tr>
+            <tr class="deduct-row"><td>SEP-IRA Contribution</td><td id="r_ded_sep2">$0</td></tr>
+            <tr class="deduct-row"><td>SIMPLE IRA Contribution</td><td id="r_ded_simple2">$0</td></tr>
+            <tr class="deduct-row"><td>Software &amp; Subscriptions</td><td id="r_ded_software2">$0</td></tr>
+            <tr class="deduct-row"><td>Business Travel</td><td id="r_ded_travel2">$0</td></tr>
+            <tr class="deduct-row"><td>Meals (50% of entered amount)</td><td id="r_ded_meals2">$0</td></tr>
+            <tr class="deduct-row"><td>Phone &amp; Internet</td><td id="r_ded_phone2">$0</td></tr>
+            <tr class="deduct-row"><td>Advertising &amp; Marketing</td><td id="r_ded_marketing2">$0</td></tr>
+            <tr class="deduct-row"><td>Other Business Expenses</td><td id="r_ded_other2">$0</td></tr>
+            <tr class="total-row">
+              <td>Total Deductions</td>
+              <td id="r_ded_total2">$0</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="results-grid" style="margin-top:18px;">
+          <div class="result-box success">
+            <div class="result-label">Total Deductions</div>
+            <div class="result-value" id="r_ded_total">$0</div>
+            <div class="result-sub">Reduces taxable income</div>
+          </div>
+          <div class="result-box highlight">
+            <div class="result-label">Reduced Net Profit</div>
+            <div class="result-value" id="r_ded_reduced_profit">$0</div>
+            <div class="result-sub">After all deductions</div>
+          </div>
+          <div class="result-box success">
+            <div class="result-label">Estimated Tax Saved</div>
+            <div class="result-value" id="r_ded_tax_saved">$0</div>
+            <div class="result-sub">vs. taking no deductions</div>
+          </div>
+        </div>
+
+        <div class="success-box" style="margin-top:14px;">
+          <strong>Pro Tip:</strong> Every dollar of legitimate business deductions reduces both your
+          federal income tax AND your self-employment tax. At a combined marginal rate of ~37% + 15.3%
+          SE tax, each $1,000 of deductions can save you $150–$280 in total taxes depending on your
+          tax bracket. Keep receipts, use dedicated business accounts, and document the business purpose
+          for every expense.
+        </div>
+
+      </div>
+    </div>
+
+  </section><!-- /tab4 -->
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer>
+  <p>
+    <strong>US Small Business Tax Calculator 2025</strong> &nbsp;|&nbsp;
+    Built by <a href="https://github.com/DarnOsint" target="_blank" rel="noopener">DarnOsint</a> &nbsp;|&nbsp;
+    <a href="https://github.com/DarnOsint/us-small-business-tax-calculator" target="_blank" rel="noopener">GitHub</a> &nbsp;|&nbsp;
+    MIT License
+  </p>
+  <p class="disclaimer">
+    This calculator is for <strong>educational and estimation purposes only</strong>. It is not tax advice.
+    Tax laws change and individual circumstances vary significantly. Always consult a qualified CPA,
+    enrolled agent, or tax attorney before making tax decisions. IRS rates and limits are for 2025.
+  </p>
+  <p style="margin-top:10px;font-size:0.75rem;">
+    Donate: BTC <code style="color:#f59e0b;font-size:0.7rem;">bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</code> &nbsp;|&nbsp;
+    SOL <code style="color:#a855f7;font-size:0.7rem;">DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</code>
+  </p>
+</footer>
+
+<script src="script.js"></script>
+
+<!-- Sync summary table in Tab 4 with individual result elements -->
+<script>
+(function() {
+  // Mirror deduction values to the summary table rows
+  const mirrorMap = [
+    ['r_ded_home',      'r_ded_home2'],
+    ['r_ded_vehicle',   'r_ded_vehicle2'],
+    ['r_ded_health',    'r_ded_health2'],
+    ['r_ded_sep',       'r_ded_sep2'],
+    ['r_ded_simple',    'r_ded_simple2'],
+    ['r_ded_software',  'r_ded_software2'],
+    ['r_ded_travel',    'r_ded_travel2'],
+    ['r_ded_meals',     'r_ded_meals2'],
+    ['r_ded_phone',     'r_ded_phone2'],
+    ['r_ded_marketing', 'r_ded_marketing2'],
+    ['r_ded_other',     'r_ded_other2'],
+    ['r_ded_total',     'r_ded_total2'],
+    // S-Corp mirror
+    ['r_sc_llc_total',  'r_sc_llc_total2'],
+    ['r_sc_corp_total', 'r_sc_corp_total2'],
+  ];
+
+  // Mirror results for the quarterly total
+  function mirrorQuarterlyTotal() {
+    const src = document.getElementById('r_total_federal');
+    const dst = document.getElementById('r_total_federal_q');
+    if (src && dst) dst.textContent = src.textContent;
+  }
+
+  // Use a MutationObserver to keep mirrors in sync
+  function setupMirror(srcId, dstId) {
+    const src = document.getElementById(srcId);
+    const dst = document.getElementById(dstId);
+    if (!src || !dst) return;
+    const observer = new MutationObserver(() => {
+      dst.textContent = src.textContent;
+    });
+    observer.observe(src, { childList: true, characterData: true, subtree: true });
+    dst.textContent = src.textContent;
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    mirrorMap.forEach(([s, d]) => setupMirror(s, d));
+
+    // Also mirror quarterly total
+    const qSrc = document.getElementById('r_total_federal');
+    if (qSrc) {
+      const observer = new MutationObserver(mirrorQuarterlyTotal);
+      observer.observe(qSrc, { childList: true, characterData: true, subtree: true });
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
